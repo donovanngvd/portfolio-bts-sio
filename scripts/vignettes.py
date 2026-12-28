@@ -17,8 +17,8 @@ OUT = Path("assets/vignettes")
 MANIFEST = OUT / "manifest.json"
 # Cadre d’une vignette : environ 440 × 230 pixels à l’écran, doublé pour les écrans haute densité.
 DEFAULT_BOX = (880, 460)
-# Les captures Téléo occupent toute la largeur de la fiche : elles gardent leur taille d’origine.
-WIDE_GALLERIES = {"teleo-group"}
+# Fiches dont les captures occupent toute la largeur et gardent leur taille d’origine.
+WIDE_GALLERIES = set()
 WIDE_BOX = (1800, 1800)
 QUALITY = 82
 

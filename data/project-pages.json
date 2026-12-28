@@ -825,93 +825,267 @@
     "kind": "project",
     "eyebrow": "Stage en entreprise · Réseau, web et téléphonie",
     "title": "Mon stage chez Téléo Group",
-    "lead": "Cinq semaines dans un intégrateur B2B en télécoms et informatique : mise en ligne du site de l’entreprise, inventaire et plan de segmentation du réseau du bureau, téléphonie IP pour un client.",
+    "lead": "Cinq semaines dans un intégrateur B2B en télécoms et informatique : création et suivi du site de l’entreprise, inventaire du réseau du bureau, téléphonie IP chez un client, aide aux utilisateurs et présence en ligne.",
     "date": "9 nov. – 11 déc. 2026",
     "context": "Stage de deuxième année de BTS SIO SISR, du 9 novembre au 11 décembre 2026, chez Téléo Group (Alfortville, Vitry-sur-Seine). Cette petite entreprise de deux personnes accompagne les professionnels en téléphonie, réseau, informatique, cloud, sécurité et impression.",
-    "goal": "Donner à l’entreprise un site vitrine maintenable, mieux connaître son propre réseau et appuyer l’activité auprès des clients.",
-    "role": "J’ai conçu et mis en ligne le site, géré son DNS, inventorié le réseau du bureau, préparé un plan de segmentation par VLAN et participé à la configuration de la téléphonie IP d’un client. J’ai travaillé directement avec le dirigeant et le commercial, mes deux tuteurs.",
+    "goal": "Donner à l’entreprise un site vitrine facile à maintenir, mieux connaître son propre réseau et aider ses utilisateurs et ses clients.",
+    "role": "J’ai piloté la création du site, préparé son déploiement et ses enregistrements DNS, inventorié le réseau du bureau, participé à la configuration de téléphones IP chez un client et aidé les utilisateurs au quotidien. J’ai utilisé un assistant IA pour produire une partie du code et des contenus : j’ai recueilli le besoin, testé et fait corriger chaque version. J’ai travaillé directement avec le dirigeant et le commercial, mes deux tuteurs.",
     "tools": [
+      "HTML / CSS / JavaScript",
       "Cloudflare Pages",
       "DNS",
       "Nmap",
-      "VLAN 802.1Q",
-      "Switch et Wi-Fi gérés",
       "Téléphonie IP Yealink",
-      "HTML / CSS",
+      "DWService",
+      "Outlook",
       "Search Console"
     ],
     "sections": [
       {
         "id": "site",
-        "title": "Mettre en ligne le site et gérer son DNS",
+        "title": "Créer et mettre en ligne teleogroup.fr",
         "paragraphs": [
-          "J’ai conçu le site vitrine teleogroup.fr, un site statique de huit pages et une page 404, et je l’ai mis en ligne sur Cloudflare Pages le 10 novembre.",
-          "La zone DNS est gérée sur Cloudflare, tandis que la messagerie reste chez IONOS : j’ai conservé les enregistrements MX à l’identique pour ne pas couper les mails, et ajouté l’enregistrement TXT de validation Google.",
-          "J’ai ensuite déclaré le site dans Google Search Console avec un sitemap et un robots.txt, activé Cloudflare Web Analytics et ajouté les métadonnées de partage. Le site a reçu plusieurs mises à jour, dont un nouveau titre d’accueil en décembre."
+          "L’entreprise voulait être plus visible auprès des professionnels. Il lui fallait un site clair, adapté au mobile, facile à maintenir et rattaché à son domaine, sans perturber sa messagerie."
+        ],
+        "bullets": [
+          "Recueil du besoin et de l’identité visuelle, puis maquette testée en local avec Live Server.",
+          "Site statique en HTML, CSS et JavaScript : accueil, six pages d’activité, confidentialité, mentions légales et page 404.",
+          "Préparation du déploiement sur Cloudflare Pages, en ligne le 10 novembre 2026 avec le compte Cloudflare du dirigeant.",
+          "DNS : zone chez Cloudflare pour le site, enregistrements MX conservés chez IONOS pour la messagerie, enregistrement TXT pour valider le domaine auprès de Google.",
+          "Documentation de passation : mise à jour, sauvegarde et retour arrière."
+        ],
+        "after": [
+          "Difficulté rencontrée : le déploiement en ligne de commande avec Wrangler a échoué sur le poste de l’entreprise. J’ai retenu le dépôt direct du dossier dans Cloudflare Pages, plus simple à reprendre pour elle."
         ]
       },
       {
         "id": "reseau",
-        "title": "Inventorier et cartographier le réseau du bureau",
+        "title": "Inventorier le réseau du bureau",
         "paragraphs": [
-          "À la demande de l’entreprise, j’ai inventorié le réseau du bureau par un scan Nmap : une trentaine d’appareils identifiés. J’ai ensuite cartographié le switch administrable, le routeur et le réseau Wi-Fi géré.",
-          "Cet inventaire sert de point de départ : on ne protège bien que ce que l’on connaît. Les détails techniques du réseau restent internes à l’entreprise."
-        ]
-      },
-      {
-        "id": "vlan",
-        "title": "Préparer l’isolement d’une pièce par VLAN",
-        "paragraphs": [
-          "J’ai étudié l’isolement d’une pièce du bureau par VLAN 802.1Q et rédigé le plan : configuration cible, sauvegarde préalable de la configuration et procédure de retour arrière.",
-          "Ce plan n’a pas été appliqué en production pendant le stage. Préparer le retour arrière avant toute modification d’un équipement en service fait partie du travail."
+          "À la demande de l’entreprise, j’ai inventorié le réseau du bureau avec Nmap : 27 appareils détectés le 25 novembre, 30 le 30 novembre. C’est une découverte d’hôtes, sans test des ports. J’ai recoupé les résultats avec les étiquettes du matériel.",
+          "Cet inventaire sert de point de départ : on ne protège bien que ce que l’on connaît. Les adresses, les modèles et le plan du réseau restent internes à l’entreprise."
         ]
       },
       {
         "id": "telephonie",
         "title": "Configurer la téléphonie IP d’un client",
         "paragraphs": [
-          "Pour un établissement culturel client, j’ai participé à la configuration de moins de dix postes Yealink : comptes IP, messagerie vocale, prédécroché et horaires d’ouverture.",
-          "J’ai aussi utilisé DWService pour la prise en main à distance."
+          "Pour un établissement culturel client, j’ai participé à la configuration de moins de dix postes Yealink : paramètres IP, messagerie vocale, prédécroché et horaires d’ouverture. Il fallait traduire le fonctionnement du lieu (horaires, absences, accueil) en réglages de téléphonie."
         ]
       },
       {
-        "id": "passation",
-        "title": "Documenter et soutenir l’activité",
+        "id": "audit",
+        "title": "Contrôler et sécuriser le site",
         "paragraphs": [
-          "J’ai rédigé une documentation de passation du site : comment déployer une mise à jour et comment revenir à la version précédente.",
-          "J’ai également préparé des supports pour l’entreprise (signatures mail, modèles Outlook, présentation sur le RAID et le dépannage, questionnaire client), animé ses réseaux sociaux et constitué des listes de prospection B2B à partir de données ouvertes (base Sirene)."
+          "Après la mise en ligne, j’ai corrigé une première anomalie le 16 novembre, puis fait un audit complet le 8 décembre."
+        ],
+        "table": {
+          "caption": "Constats et corrections",
+          "head": [
+            "Constat",
+            "Correction"
+          ],
+          "rows": [
+            [
+              "Une adresse inexistante affichait l’accueil avec un code 200",
+              "Ajout d’une page 404 dédiée, qui renvoie le bon code"
+            ],
+            [
+              "Mentions légales absentes",
+              "Page dédiée, liée depuis le pied de page"
+            ],
+            [
+              "Mesure d’audience non citée dans la notice de confidentialité",
+              "Paragraphe ajouté"
+            ],
+            [
+              "En-têtes de sécurité absents",
+              "Fichier _headers : HSTS, X-Frame-Options et Permissions-Policy"
+            ],
+            [
+              "Film de 6,65 Mo",
+              "Passage de 60 à 30 images par seconde, soit environ 2 Mo"
+            ],
+            [
+              "Adresses et téléphone absents des données lues par Google",
+              "Données structurées LocalBusiness"
+            ]
+          ]
+        },
+        "after": [
+          "Les corrections ont été contrôlées en ligne le 28 décembre 2026. Prochaine amélioration possible : une politique CSP, encore absente du fichier _headers."
         ]
+      },
+      {
+        "id": "assistance",
+        "title": "Aider les utilisateurs",
+        "paragraphs": [
+          "Le responsable commercial avait besoin d’aide régulière sur son poste."
+        ],
+        "bullets": [
+          "Aide à distance : remplacement de TeamViewer par DWService, avec une session temporaire ouverte par l’utilisateur, testé le 17 novembre.",
+          "Outlook : installation et création de quatre modèles de courriels.",
+          "Prise en main : fiche mémo des raccourcis Windows de base.",
+          "Qualification des demandes : questionnaire technique pour les prospects, en version longue puis courte."
+        ]
+      },
+      {
+        "id": "presence",
+        "title": "Développer la présence en ligne",
+        "paragraphs": [
+          "Il s’agissait de faire connaître l’entreprise auprès des professionnels et d’améliorer sa visibilité."
+        ],
+        "bullets": [
+          "Référencement : sitemap, robots.txt, validation du domaine dans Google Search Console et aperçu de partage.",
+          "Mesure d’audience avec Cloudflare Web Analytics.",
+          "Réseaux sociaux : profil Facebook (244 abonnés le 8 décembre) et groupe d’entraide pour les professionnels (29 membres le 10 décembre).",
+          "Supports à la charte de l’entreprise : publicités, conseils, film de 20 secondes et fiche sur les niveaux RAID validée par le dirigeant."
+        ]
+      },
+      {
+        "id": "competences-bts",
+        "title": "Compétences du bloc 1 travaillées pendant le stage",
+        "paragraphs": [
+          "Correspondance avec le bloc « Support et mise à disposition de services informatiques » du BTS SIO."
+        ],
+        "table": {
+          "caption": "Compétences, missions et preuves",
+          "head": [
+            "Compétence",
+            "Mission",
+            "Preuve sur cette page"
+          ],
+          "rows": [
+            [
+              "Gérer le patrimoine informatique",
+              "Inventaire du réseau avec Nmap",
+              "Relevés Nmap masqués en PDF"
+            ],
+            [
+              "Répondre aux incidents et aux demandes",
+              "Aide à distance, Outlook, téléphonie IP",
+              "Description seule"
+            ],
+            [
+              "Développer la présence en ligne",
+              "Site, référencement, réseaux sociaux",
+              "Captures du site et des supports"
+            ],
+            [
+              "Travailler en mode projet",
+              "Recueil du besoin, tests et corrections du site",
+              "Cycle de mise à jour, tableau des corrections"
+            ],
+            [
+              "Mettre à disposition un service informatique",
+              "Déploiement, contrôle et passation du site",
+              "Schémas, procédure et contrôle en PDF"
+            ]
+          ]
+        }
       }
     ],
     "outcomes": [
-      "Le site teleogroup.fr en ligne sur Cloudflare Pages, avec DNS, messagerie et référencement vérifiés.",
-      "Un inventaire du réseau du bureau (une trentaine d’appareils) et sa cartographie.",
-      "Un plan de segmentation par VLAN avec sauvegarde et retour arrière.",
-      "La configuration de postes de téléphonie IP pour un client.",
-      "Une documentation de passation pour que l’entreprise reste autonome."
+      "Le site teleogroup.fr en ligne en HTTPS, avec une messagerie restée en service chez IONOS.",
+      "Un site contrôlé et corrigé : page 404, mentions légales, en-têtes de sécurité, film allégé d’environ 70 %.",
+      "Un inventaire du réseau du bureau : 30 appareils au dernier relevé.",
+      "Une participation à la configuration de téléphones IP chez un client.",
+      "Une procédure de mise à jour et de retour arrière pour que l’entreprise reste autonome."
     ],
     "takeaways": [
-      "Changer un DNS demande de savoir ce qui dépend de chaque enregistrement, comme la messagerie.",
-      "Toute modification d’un équipement en production se prépare avec une sauvegarde et un retour arrière.",
-      "Dans une petite structure, il faut savoir passer du réseau au client et à la communication.",
+      "Séparer le site et la messagerie d’un même domaine demande de connaître le rôle de chaque enregistrement DNS.",
+      "Un site en ligne se surveille : codes HTTP, en-têtes, poids des fichiers et obligations légales.",
+      "Il faut poser les bonnes questions avant de proposer une solution, et laisser un support que l’utilisateur peut suivre seul.",
       "Bilan : mes deux tuteurs se sont dits satisfaits de mon travail."
     ],
     "gallery": [
       {
-        "src": "assets/images/teleo-accueil.jpg",
-        "alt": "Page d’accueil du site Téléo Group présentant le groupe et ses moyens de contact",
-        "caption": "Page d’accueil de Téléo Group : présentation du groupe, navigation vers les activités et accès au téléphone et au courriel."
+        "src": "captures/teleo/site-01-accueil-ordinateur.jpg",
+        "alt": "Page d’accueil de teleogroup.fr sur ordinateur",
+        "caption": "Accueil de teleogroup.fr sur ordinateur."
       },
       {
-        "src": "assets/images/teleo-activites.jpg",
-        "alt": "Section Nos activités du site Téléo Group avec les cartes de ses six pôles",
-        "caption": "Présentation des six pôles d’activité et accès aux pages détaillant les prestations."
+        "src": "captures/teleo/site-08-mobile.jpg",
+        "alt": "Accueil, activités et contact du site sur mobile",
+        "caption": "Accueil, activités et contact sur mobile."
+      },
+      {
+        "src": "captures/teleo/site-05-page-reseaux.jpg",
+        "alt": "Page d’activité Réseaux du site",
+        "caption": "Une des six pages d’activité : « Réseaux »."
+      },
+      {
+        "src": "captures/teleo/site-06-mentions-legales.jpg",
+        "alt": "Page des mentions légales du site",
+        "caption": "Mentions légales ajoutées après l’audit."
+      },
+      {
+        "src": "captures/teleo/site-07-page-404.jpg",
+        "alt": "Page introuvable du site avec un bouton de retour à l’accueil",
+        "caption": "Page affichée pour une adresse inexistante."
+      },
+      {
+        "src": "captures/teleo/schema-01-dns-hebergement.png",
+        "alt": "Schéma : le DNS et le site chez Cloudflare, la messagerie chez IONOS",
+        "caption": "Répartition entre Cloudflare (DNS et site) et IONOS (messagerie)."
+      },
+      {
+        "src": "captures/teleo/schema-02-cycle-mise-a-jour.png",
+        "alt": "Schéma : préparer, tester, déployer, contrôler, avec retour à la version précédente",
+        "caption": "Cycle de mise à jour et retour arrière."
+      },
+      {
+        "src": "captures/teleo/com-01-profil-facebook.png",
+        "alt": "Profil Facebook TeleoGroup France avec 244 abonnés",
+        "caption": "Profil Facebook de l’entreprise."
+      },
+      {
+        "src": "captures/teleo/com-02-groupe-entraide.png",
+        "alt": "Groupe Facebook Problèmes opérateurs, Entraide PRO",
+        "caption": "Groupe d’entraide réservé aux professionnels."
+      },
+      {
+        "src": "captures/teleo/com-03-publicites-depannage.jpg",
+        "alt": "Six publicités pour le dépannage informatique",
+        "caption": "Publicités pour le dépannage."
+      },
+      {
+        "src": "captures/teleo/com-04-visuels-entraide.jpg",
+        "alt": "Six visuels de conseils télécoms",
+        "caption": "Visuels de conseils préparés pour le groupe."
+      },
+      {
+        "src": "captures/teleo/com-05-fiche-raid-1.jpg",
+        "alt": "Fiche présentant les niveaux RAID 0, 1, 5, 6 et 10",
+        "caption": "Fiche commerciale sur le RAID, première page."
+      },
+      {
+        "src": "captures/teleo/com-06-fiche-raid-2.jpg",
+        "alt": "Tableau pour choisir un niveau RAID",
+        "caption": "Fiche commerciale sur le RAID, deuxième page."
+      },
+      {
+        "src": "captures/teleo/com-07-film.jpg",
+        "alt": "Six images du film de présentation de l’entreprise",
+        "caption": "Images du film d’entreprise de 20 secondes."
       }
     ],
     "documents": [
       {
         "href": "https://teleogroup.fr/",
         "label": "Voir le site Téléo Group"
+      },
+      {
+        "href": "documents/teleo/releves-nmap-masques.pdf",
+        "label": "Relevés Nmap du réseau, données masquées"
+      },
+      {
+        "href": "documents/teleo/procedure-mise-a-jour.pdf",
+        "label": "Procédure de mise à jour et de retour arrière"
+      },
+      {
+        "href": "documents/teleo/controle-site.pdf",
+        "label": "Contrôle du site et fichiers de configuration"
       }
     ],
     "related": [

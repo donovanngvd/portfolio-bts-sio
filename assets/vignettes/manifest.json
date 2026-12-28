@@ -1,24 +1,4 @@
 {
-  "assets/images/teleo-accueil.jpg": {
-    "src": "assets/vignettes/assets/images/teleo-accueil.webp",
-    "width": 1295,
-    "height": 544,
-    "box": [
-      1800,
-      1800
-    ],
-    "source_sha256": "dfc5cbb9951912b65aec795c1874b581ed6153ecf6693f6d8742ae250de021b4"
-  },
-  "assets/images/teleo-activites.jpg": {
-    "src": "assets/vignettes/assets/images/teleo-activites.webp",
-    "width": 1295,
-    "height": 830,
-    "box": [
-      1800,
-      1800
-    ],
-    "source_sha256": "d4568dfe60bafd6686b265349df43cba96b4003eed2c55c947f6154953a6edd7"
-  },
   "captures/active-directory/ad-dns.png": {
     "src": "assets/vignettes/captures/active-directory/ad-dns.webp",
     "width": 407,
@@ -458,5 +438,145 @@
       460
     ],
     "source_sha256": "f183a7046d9410dec974d0acb09df759a295022377ceb374c0f0be13c8892c40"
+  },
+  "captures/teleo/com-01-profil-facebook.png": {
+    "src": "assets/vignettes/captures/teleo/com-01-profil-facebook.webp",
+    "width": 800,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "0080350afaeaa9ef7bfbeea1758ad699d59f47e50fd970d52e856ab714fb87ac"
+  },
+  "captures/teleo/com-02-groupe-entraide.png": {
+    "src": "assets/vignettes/captures/teleo/com-02-groupe-entraide.webp",
+    "width": 880,
+    "height": 298,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "892e55aea0915b1c09b4b1165a244d8c6da3eae96e74c8677d6634e08783a26a"
+  },
+  "captures/teleo/com-03-publicites-depannage.jpg": {
+    "src": "assets/vignettes/captures/teleo/com-03-publicites-depannage.webp",
+    "width": 616,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "2f1f531879c3b3ce81abfecbd4f4821855ea0c7106295f2987e4990f22059f55"
+  },
+  "captures/teleo/com-04-visuels-entraide.jpg": {
+    "src": "assets/vignettes/captures/teleo/com-04-visuels-entraide.webp",
+    "width": 552,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "f80843fbc615b41a90a57fdd60fe88fb68a730091859e4ab067f10fdd86c9679"
+  },
+  "captures/teleo/com-05-fiche-raid-1.jpg": {
+    "src": "assets/vignettes/captures/teleo/com-05-fiche-raid-1.webp",
+    "width": 818,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "e76db506b3b2e3312b461e99f98efb9aa8d7df4f4a3b90d8bdb8876e32085f52"
+  },
+  "captures/teleo/com-06-fiche-raid-2.jpg": {
+    "src": "assets/vignettes/captures/teleo/com-06-fiche-raid-2.webp",
+    "width": 818,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "09e3c16981d9d7e02e082897f35228358e5eebd5a715d3ab995341a387f69d65"
+  },
+  "captures/teleo/com-07-film.jpg": {
+    "src": "assets/vignettes/captures/teleo/com-07-film.webp",
+    "width": 880,
+    "height": 330,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "df9e115f59144c887331d2552dc5f1ce5c094156a5d0d7dd133cae9db1f31c4c"
+  },
+  "captures/teleo/schema-01-dns-hebergement.png": {
+    "src": "assets/vignettes/captures/teleo/schema-01-dns-hebergement.webp",
+    "width": 880,
+    "height": 453,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "11443f65614cbe3dda43303fab0cd2464197b44dd1e2dfecd6942761fad8aeaf"
+  },
+  "captures/teleo/schema-02-cycle-mise-a-jour.png": {
+    "src": "assets/vignettes/captures/teleo/schema-02-cycle-mise-a-jour.webp",
+    "width": 880,
+    "height": 295,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "f8738058c3e7368e5c35de384ceab3cd94e912ab472332ce416ec720aedb321f"
+  },
+  "captures/teleo/site-01-accueil-ordinateur.jpg": {
+    "src": "assets/vignettes/captures/teleo/site-01-accueil-ordinateur.webp",
+    "width": 736,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "bf385cc4d83e66afacc353ee89e8a7665670c4b1141ebbdc34b250ed3968e80e"
+  },
+  "captures/teleo/site-05-page-reseaux.jpg": {
+    "src": "assets/vignettes/captures/teleo/site-05-page-reseaux.webp",
+    "width": 736,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "2eb28ff9757fd25a9d3dcbf90d6bc11c8af9aabd25a0b85bb8001fed47e9db90"
+  },
+  "captures/teleo/site-06-mentions-legales.jpg": {
+    "src": "assets/vignettes/captures/teleo/site-06-mentions-legales.webp",
+    "width": 736,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "51cefce45b008d660ad8c3880136c2a8bbc3da87a96d5e9b02a281fa119fd9b3"
+  },
+  "captures/teleo/site-07-page-404.jpg": {
+    "src": "assets/vignettes/captures/teleo/site-07-page-404.webp",
+    "width": 736,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "501aa996270192f355567c9a5b9e7b51affa4023a9db2585696b2e1f2283adfd"
+  },
+  "captures/teleo/site-08-mobile.jpg": {
+    "src": "assets/vignettes/captures/teleo/site-08-mobile.webp",
+    "width": 663,
+    "height": 460,
+    "box": [
+      880,
+      460
+    ],
+    "source_sha256": "95ab28b06924c7b9f79793033a13be1e7ece0c6800111927233fb2a852a5df44"
   }
 }
