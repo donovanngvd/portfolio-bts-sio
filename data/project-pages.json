@@ -825,16 +825,15 @@
     "kind": "project",
     "eyebrow": "Stage en entreprise · Réseau, web et téléphonie",
     "title": "Mon stage chez Téléo Group",
-    "lead": "Cinq semaines dans un intégrateur B2B en télécoms et informatique : mise en ligne du site de l’entreprise, inventaire et plan de segmentation du réseau du bureau, téléphonie IP pour un client.",
+    "lead": "Cinq semaines dans un intégrateur B2B en télécoms et informatique : mise en ligne du site de l’entreprise, inventaire du réseau du bureau, téléphonie IP pour un client.",
     "date": "9 nov. – 11 déc. 2026",
     "context": "Stage de deuxième année de BTS SIO SISR, du 9 novembre au 11 décembre 2026, chez Téléo Group (Alfortville, Vitry-sur-Seine). Cette petite entreprise de deux personnes accompagne les professionnels en téléphonie, réseau, informatique, cloud, sécurité et impression.",
     "goal": "Donner à l’entreprise un site vitrine maintenable, mieux connaître son propre réseau et appuyer l’activité auprès des clients.",
-    "role": "J’ai conçu et mis en ligne le site, géré son DNS, inventorié le réseau du bureau, préparé un plan de segmentation par VLAN et participé à la configuration de la téléphonie IP d’un client. J’ai travaillé directement avec le dirigeant et le commercial, mes deux tuteurs.",
+    "role": "J’ai conçu et mis en ligne le site, géré son DNS, inventorié le réseau du bureau et participé à la configuration de la téléphonie IP d’un client. J’ai travaillé directement avec le dirigeant et le commercial, mes deux tuteurs.",
     "tools": [
       "Cloudflare Pages",
       "DNS",
       "Nmap",
-      "VLAN 802.1Q",
       "Switch et Wi-Fi gérés",
       "Téléphonie IP Yealink",
       "HTML / CSS",
@@ -859,14 +858,6 @@
         ]
       },
       {
-        "id": "vlan",
-        "title": "Préparer l’isolement d’une pièce par VLAN",
-        "paragraphs": [
-          "J’ai étudié l’isolement d’une pièce du bureau par VLAN 802.1Q et rédigé le plan : configuration cible, sauvegarde préalable de la configuration et procédure de retour arrière.",
-          "Ce plan n’a pas été appliqué en production pendant le stage. Préparer le retour arrière avant toute modification d’un équipement en service fait partie du travail."
-        ]
-      },
-      {
         "id": "telephonie",
         "title": "Configurer la téléphonie IP d’un client",
         "paragraphs": [
@@ -886,13 +877,11 @@
     "outcomes": [
       "Le site teleogroup.fr en ligne sur Cloudflare Pages, avec DNS, messagerie et référencement vérifiés.",
       "Un inventaire du réseau du bureau (une trentaine d’appareils) et sa cartographie.",
-      "Un plan de segmentation par VLAN avec sauvegarde et retour arrière.",
       "La configuration de postes de téléphonie IP pour un client.",
       "Une documentation de passation pour que l’entreprise reste autonome."
     ],
     "takeaways": [
       "Changer un DNS demande de savoir ce qui dépend de chaque enregistrement, comme la messagerie.",
-      "Toute modification d’un équipement en production se prépare avec une sauvegarde et un retour arrière.",
       "Dans une petite structure, il faut savoir passer du réseau au client et à la communication.",
       "Bilan : mes deux tuteurs se sont dits satisfaits de mon travail."
     ],

@@ -56,7 +56,7 @@ LINKS = [
 ]
 PROFILE = (
     "Étudiant en deuxième année de BTS SIO SISR à l’EFREI. En entreprise : DNS, inventaire réseau, "
-    "segmentation VLAN, téléphonie IP et support Windows. En parallèle, pratique de la sécurité défensive "
+    "téléphonie IP et support Windows. En parallèle, pratique de la sécurité défensive "
     "sur mes propres machines : durcissement, contrôle de l’exposition réseau et documentation."
 )
 
@@ -90,8 +90,7 @@ EXPERIENCES = [
         "lines": [
             "Site teleogroup.fr conçu et mis en ligne sur Cloudflare Pages ; DNS géré sur Cloudflare "
             "en conservant la messagerie IONOS (MX) ; Search Console ; documentation de déploiement et de retour arrière.",
-            "Inventaire du réseau du bureau (Nmap, 30 appareils), cartographie du switch, du routeur et du Wi-Fi ; "
-            "plan de segmentation VLAN 802.1Q avec sauvegarde et retour arrière.",
+            "Inventaire du réseau du bureau (Nmap, 30 appareils), cartographie du switch, du routeur et du Wi-Fi.",
             "Téléphonie IP Yealink pour un client (moins de 10 postes) ; prise en main à distance.",
             "Supports commerciaux, réseaux sociaux et prospection B2B à partir de données ouvertes (Sirene).",
         ],
