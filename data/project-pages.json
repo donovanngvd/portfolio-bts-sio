@@ -862,7 +862,7 @@
         "id": "reseau",
         "title": "Inventorier le réseau du bureau",
         "paragraphs": [
-          "À la demande de l’entreprise, j’ai inventorié le réseau du bureau avec Nmap : 27 appareils détectés le 25 novembre, 30 le 30 novembre. J’ai recoupé les résultats avec les étiquettes du matériel.",
+          "À la demande de l’entreprise, j’ai inventorié le réseau du bureau avec Nmap : 27 appareils détectés le 25 novembre, 30 le 30 novembre. C’est une découverte d’hôtes, sans test des ports. J’ai recoupé les résultats avec les étiquettes du matériel.",
           "Cet inventaire sert de point de départ : on ne protège bien que ce que l’on connaît. Les adresses, les modèles et le plan du réseau restent internes à l’entreprise."
         ]
       },
@@ -959,7 +959,7 @@
             [
               "Gérer le patrimoine informatique",
               "Inventaire du réseau avec Nmap",
-              "Description seule, données internes"
+              "Relevés Nmap masqués en PDF"
             ],
             [
               "Répondre aux incidents et aux demandes",
@@ -1074,6 +1074,10 @@
       {
         "href": "https://teleogroup.fr/",
         "label": "Voir le site Téléo Group"
+      },
+      {
+        "href": "documents/teleo/releves-nmap-masques.pdf",
+        "label": "Relevés Nmap du réseau, données masquées"
       },
       {
         "href": "documents/teleo/procedure-mise-a-jour.pdf",
