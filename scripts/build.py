@@ -236,7 +236,7 @@ def project_card(slug, kicker, title, description, tools, categories, visual, fe
 
 
 def home_page():
-    teleo = project_card("teleo-group", "En entreprise · Stage 2026", "Téléo Group", "Mettre en ligne le site de l’entreprise et gérer son DNS, inventorier le réseau du bureau et configurer la téléphonie IP d’un client.", ["Cloudflare / DNS", "Nmap", "Téléphonie IP"], "entreprise reseaux", '<img src="assets/images/teleo.webp" alt="" width="1295" height="544" loading="lazy">', True)
+    teleo = project_card("teleo-group", "En entreprise · Stage 2026", "Téléo Group", "Créer et suivre le site de l’entreprise, inventorier le réseau du bureau, participer à la téléphonie IP d’un client et aider les utilisateurs.", ["Cloudflare / DNS", "Nmap", "Téléphonie IP"], "entreprise reseaux", '<img src="assets/images/teleo.webp" alt="" width="1295" height="544" loading="lazy">', True)
     ad = project_card("tp-active-directory", "Laboratoire · Systèmes", "Un domaine Windows, de A à AD", "Organiser les comptes et les accès avec Active Directory, appliquer des GPO et vérifier les services depuis les postes clients.", ["Windows Server", "Active Directory", "GPO"], "systemes", '<img src="assets/images/active-directory.webp" alt="" width="941" height="610" loading="lazy">')
     terminal = '<div class="terminal-preview"><div class="terminal-top">debian · services web</div><div class="terminal-body"><span class="prompt">$</span> systemctl is-active apache2<br>active<br><span class="prompt">$</span> systemctl is-active mariadb<br>active<br><span class="comment"># Déployer, vérifier, documenter.</span></div></div>'
     linux = project_card("filrouge-sisr", "Laboratoire · Systèmes & sécurité", "Du serveur Linux à l’application web", "Déployer une application PHP et sa base MariaDB sur Debian, puis travailler sur les accès, le chiffrement et le filtrage.", ["Debian", "Apache / MariaDB", "UFW / TLS"], "systemes securite", terminal)
@@ -305,7 +305,7 @@ def home_page():
         <div class="about-grid"><div class="about-copy" id="a-propos"><p class="eyebrow">Mon parcours</p><h2 id="about-title">Comprendre comment<br>tout fonctionne.</h2><p>Après un bac professionnel en systèmes numériques, j’ai poursuivi en BTS SIO, option Solutions d’infrastructure, systèmes et réseaux. J’aime partir d’un besoin concret, mettre en place une solution et comprendre ce qui se passe quand elle ne fonctionne pas comme prévu.</p><p>Je souhaite rejoindre une équipe informatique, en alternance ou sur un poste, pour participer à son travail quotidien et progresser en systèmes, réseaux et sécurité.</p><div class="about-note">En parallèle de mes études, mon emploi chez McDonald’s à l’aéroport d’Orly, depuis juillet 2024, m’apprend la rigueur, le travail d’équipe et le sens du service.</div></div>
           <div class="timeline">
             <article class="timeline-item"><p class="timeline-date">2025–2027 · Formation en cours</p><h3>BTS SIO, option SISR</h3><p>EFREI Paris, campus de Villejuif. Systèmes, réseaux, virtualisation et sécurité informatique.</p></article>
-            <article class="timeline-item"><p class="timeline-date">9 novembre au 11 décembre 2026</p><h3>Téléo Group · Stage</h3><p>Intégrateur B2B en télécoms et informatique. Mise en ligne du site et gestion du DNS, inventaire du réseau, téléphonie IP pour un client. <a href="projets/teleo-group.html">Découvrir le stage</a>.</p></article>
+            <article class="timeline-item"><p class="timeline-date">9 novembre au 11 décembre 2026</p><h3>Téléo Group · Stage</h3><p>Intégrateur B2B en télécoms et informatique. Création et suivi du site, inventaire du réseau, téléphonie IP chez un client, aide aux utilisateurs. <a href="projets/teleo-group.html">Découvrir le stage</a>.</p></article>
             <article class="timeline-item"><p class="timeline-date">Juillet–août 2026</p><h3>NAWFEL CORPORATION · Stage</h3><p>Support informatique N1 sur Windows, installation de postes et d’applications, comptes utilisateurs et suivi des demandes, dans le respect de la confidentialité des données.</p></article>
             <article class="timeline-item"><p class="timeline-date">2021–2024</p><h3>Bac pro Systèmes numériques, option RISC</h3><p>Lycée Touchard Washington, Le Mans. Premières expériences en maintenance, diagnostic et assistance informatique.</p></article>
           </div>
@@ -337,6 +337,12 @@ def project_page(page):
             contents += '<ul>' + ''.join(f'<li>{e(b)}</li>' for b in section["bullets"]) + '</ul>'
         if section.get("code"):
             contents += f'<pre><code>{e(section["code"])}</code></pre>'
+        if section.get("table"):
+            table = section["table"]
+            head = ''.join(f'<th scope="col">{e(h)}</th>' for h in table["head"])
+            rows = ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in row) + '</tr>' for row in table["rows"])
+            contents += f'<div class="table-scroll" role="region" aria-label="{e(table["caption"])}, défilement horizontal possible" tabindex="0"><table class="summary-table"><caption>{e(table["caption"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+        contents += ''.join(f'<p>{e(p)}</p>' for p in section.get("after", []))
         sections.append(f'<section class="prose-section" id="{e(section["id"])}"><h2>{e(section["title"])}</h2>{contents}</section>')
     gallery = ''.join(proof_image(g) for g in page["gallery"])
     docs = []
@@ -365,7 +371,7 @@ def project_page(page):
           <section class="project-facts" id="cadre"><h2>Le projet en quelques mots</h2><dl><dt>Le contexte</dt><dd>{e(page['context'])}</dd><dt>L’objectif</dt><dd>{e(page['goal'])}</dd><dt>Mon rôle</dt><dd>{e(page['role'])}</dd></dl></section>
           {''.join(sections)}
           <section class="prose-section outcome-box" id="resultats"><h2>Ce que j’ai réalisé</h2><ul>{''.join(f'<li>{e(o)}</li>' for o in page['outcomes'])}</ul><h3>Ce que j’en retiens</h3><ul>{''.join(f'<li>{e(t)}</li>' for t in page['takeaways'])}</ul></section>
-          <section class="prose-section" id="preuves"><h2>Captures &amp; preuves</h2><p class="gallery-hint">Sélectionnez une capture pour l’agrandir.</p><div class="proof-grid{' proof-grid-teleo' if is_teleo else ''}">{gallery}</div></section>
+          <section class="prose-section" id="preuves"><h2>Captures &amp; preuves</h2><p class="gallery-hint">Sélectionnez une capture pour l’agrandir.</p><div class="proof-grid">{gallery}</div></section>
           {documents}
         </article>
       </div>
